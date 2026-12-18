@@ -4,11 +4,11 @@ This project defines bounded tools (read-only access, human approval boundaries,
 
 ## Project Files
 
-- `input/` — Original untouched practice files (`practice-data.csv`, `mock-input.json`, `data-dictionary.csv`).
+- `practice-data.csv`, `mock-input.json`, `data-dictionary.csv` — Original untouched practice files.
 - `assumptions.md` — Input assumptions and scope recorded before building.
 - `tool-contract.json` — Tool contract defining read-only, approval-gated, and denied actions.
 - `triage_agent.py` — Python script that applies `tool-contract.json` to the 24 practice cases and runs validation tests.
-- `output/working-output.csv` — Generated results showing expected vs. observed decisions for all 24 cases.
+- `working-output.csv` — Generated results showing expected vs. observed decisions for all 24 cases.
 - `validation-template.csv` — Test log covering normal input, missing input, and constraint violation.
 
 ## Tool Boundaries Defined
@@ -20,7 +20,7 @@ This project defines bounded tools (read-only access, human approval boundaries,
 
 ## Workflow (Original to Output)
 
-`input/practice-data.csv` + `tool-contract.json` -> `triage_agent.py` -> `output/working-output.csv` + `validation-template.csv`
+`practice-data.csv` + `tool-contract.json` -> `triage_agent.py` -> `working-output.csv` + `validation-template.csv`
 
 ## How to Run (Reproducibility)
 
