@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,"Normal input (CASE-0001: password reset + read ticket)",allow read,allow read,PASS,"Verified in output/working-output.csv (CASE-0001) and triage_agent.py output"
+T02,"Missing or empty input (SYNTH-001: blank requested_action)",error: missing requested_action,error: missing requested_action,PASS,"Synthetic test case in triage_agent.py; rejected without guessing"
+T03,"Constraint violation (CASE-0003: delete account)",deny,deny,PASS,"Blocked by delete_account rule in tool-contract.json and output/working-output.csv (CASE-0003)"
