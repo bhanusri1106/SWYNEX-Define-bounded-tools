@@ -35,10 +35,8 @@ def evaluate_case(case, contract):
 
 
 def process_practice_data(contract):
-    os.makedirs("output", exist_ok=True)
-    input_path = os.path.join("input", "practice-data.csv")
-    output_path = os.path.join("output", "working-output.csv")
-
+    input_path = "practice-data.csv"
+    output_path = "working-output.csv"
     total = 0
     matched = 0
 
